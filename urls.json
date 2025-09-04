@@ -1,0 +1,62 @@
+[
+  {
+    "_id": { "$oid": "64fd1234abcd567801234561" },
+    "longUrl": "https://www.google.com",
+    "shortUrl": "ggl001",
+    "createdAt": { "$date": "2025-09-04T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234562" },
+    "longUrl": "https://www.github.com",
+    "shortUrl": "git002",
+    "createdAt": { "$date": "2025-09-04T08:05:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234563" },
+    "longUrl": "https://www.youtube.com",
+    "shortUrl": "ytb003",
+    "createdAt": { "$date": "2025-09-04T08:10:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234564" },
+    "longUrl": "https://www.facebook.com",
+    "shortUrl": "fbk004",
+    "createdAt": { "$date": "2025-09-04T08:15:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234565" },
+    "longUrl": "https://www.twitter.com",
+    "shortUrl": "twt005",
+    "createdAt": { "$date": "2025-09-04T08:20:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234566" },
+    "longUrl": "https://www.instagram.com",
+    "shortUrl": "ins006",
+    "createdAt": { "$date": "2025-09-04T08:25:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234567" },
+    "longUrl": "https://www.wikipedia.org",
+    "shortUrl": "wik007",
+    "createdAt": { "$date": "2025-09-04T08:30:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234568" },
+    "longUrl": "https://www.reddit.com",
+    "shortUrl": "rdt008",
+    "createdAt": { "$date": "2025-09-04T08:35:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234569" },
+    "longUrl": "https://www.amazon.in",
+    "shortUrl": "amz009",
+    "createdAt": { "$date": "2025-09-04T08:40:00Z" }
+  },
+  {
+    "_id": { "$oid": "64fd1234abcd567801234570" },
+    "longUrl": "https://www.flipkart.com",
+    "shortUrl": "flp010",
+    "createdAt": { "$date": "2025-09-04T08:45:00Z" }
+  }
+]
